@@ -1,16 +1,13 @@
-# blog_app
+# Blog App
 
-A new Flutter project.
+A Flutter-based blog application featuring modern state management, dependency injection, and functional programming techniques.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Flutter** – Beautiful and responsive UI
+- **Supabase** – Authentication, database, and storage
+- **BLoC / Cubit** – State management
+- **get_it** – Dependency injection
+- **Hive** – Local storage
+- **fpdart** – Functional programming utilities
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
